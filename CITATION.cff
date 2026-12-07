@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "The Gaia DR4 Faint-RVS Solar-Apex False-Hypervelocity Trap (22/22 SDSS DR18 Spectroscopic Refutation) and Zero-Point-Resilient Unbound Hypervelocity Stars (AS-037)"
+message: "If you use these Gaia DR4 RVS artifact audits, SDSS DR18 spectroscopic refutations, 6D Monte Carlo hypervelocity catalogs, or verification scripts, please cite this study."
+type: dataset
+authors:
+  - family-names: Russell
+    given-names: Sean
+    affiliation: "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia"
+date-released: 2026-12-07
+version: 1.0.0
+license: MIT
+url: "https://slopdealer.com/research/papers/as-037/"
+repository-code: "https://github.com/slopdealer/space-dealer-dr4-hypervelocity-and-rvs-trap"

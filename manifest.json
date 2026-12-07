@@ -1,0 +1,68 @@
+{
+  "study_id": "AS-037",
+  "title": "The Gaia DR4 Faint-RVS Solar-Apex False-Hypervelocity Trap (22/22 SDSS DR18 Spectroscopic Refutation) and Zero-Point-Resilient Unbound Hypervelocity Stars (AS-037)",
+  "generated_utc": "2026-12-07T17:10:44Z",
+  "file_count": 12,
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "bytes": 2707,
+      "sha256": "738a38d5c572105427e1377b2d89cba7eab481ba6d23f9a0d456954945dce9bc"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 733,
+      "sha256": "ec83e13fcb7af95079b96c33a363405b144bd6aca8199fd8fe8050fcbbb02d8e"
+    },
+    {
+      "path": "figures/fig1_faint_rvs_solar_apex_trap_and_sdss_proof.png",
+      "bytes": 944364,
+      "sha256": "95c2bfdf21afdb9b6b6b1a3790cacd40794397bb61557963b50e049997354bfc"
+    },
+    {
+      "path": "figures/fig2_unbound_hvs_escape_curve_and_3d_orbits.png",
+      "bytes": 1072442,
+      "sha256": "dd6614172c14ce46b322a4c33faca1843a738bdf2aeb0ad47d8302d2ed61cc6c"
+    },
+    {
+      "path": "figures/gold12_hypervelocity_cutout_sheet.png",
+      "bytes": 3193211,
+      "sha256": "574d09cb0beffb276c2489bb7cbd73d94d7383e8954e554773edbd080f4df465"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1116,
+      "sha256": "3ebf0736f31d4e9702b138556c48dc7a94b88669348c05b18533f096dbdf24b4"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6654,
+      "sha256": "d46639830bf14d18e3d0c277bdfeb38dfa3803e1281ba3fbfcd98dd6767da3e5"
+    },
+    {
+      "path": "tables/as037_faint_rvs_false_hvs_audit.csv",
+      "bytes": 16115,
+      "sha256": "4b920ccaf59a6445be5fb4542e3a8db6a50c8e6eb96371367270f87770e245bb"
+    },
+    {
+      "path": "tables/as037_rvs_trap_cohort_summary.csv",
+      "bytes": 1449,
+      "sha256": "a6df066c715f24d21d5ed0f609deef8b7b2432d0ea0212c9dbb09d62a8297833"
+    },
+    {
+      "path": "tables/as037_unbound_hvs_40_catalog.csv",
+      "bytes": 33131,
+      "sha256": "b94fbb37e8785c4c45813338dcae88723e529e6336509b3ea31faca28be68deb"
+    },
+    {
+      "path": "tables/gold12_hypervelocity_stars.csv",
+      "bytes": 10927,
+      "sha256": "df498c8754e6dfb5b9fb6d812a410e4b8621f28c372c67040ab7146255a7f2f9"
+    },
+    {
+      "path": "verify_as037.py",
+      "bytes": 13646,
+      "sha256": "61d42af6d519da0e54c608dbbdcc80f4e08500e253160f9aff660d07d65823fd"
+    }
+  ]
+}

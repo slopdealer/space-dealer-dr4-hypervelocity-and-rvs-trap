@@ -1,0 +1,7 @@
+cohort,n_stars,n_g_gt_15,pct_g_gt_15,n_snr_lt_6,pct_snr_lt_6,median_snr,n_vtan_lt_100,pct_vtan_lt_100,pct_l_30_150_apex,pct_l_210_330_antapex,apex_to_antapex_ratio,notes
+Full_Gaia_DR4_All_RV_gt_450,388522,384374,98.93,,,,,,18.72,24.17,0.77,"Complete gaiadr4.gaia_source census (191,328 RV>+450 + 197,194 RV<-450); raw pos/neg longitude symmetric before solar-motion boost"
+AllSky_Ultraclean_Unbound_All_RV450,22548,22272,98.78,22521,99.88,1.62,20514,90.98,27.71,20.11,1.38,"From 30,000 all-sky ultraclean |RV|>450 stars (rv_err<15, rv_nb>=15, plx/err>=10, ruwe<1.3, gof<5, blended=0)"
+AllSky_Ultraclean_POS_RV450_vGC_gt_700,6686,6621,99.03,6681,99.93,1.65,5898,88.21,63.4,2.36,26.83,Solar-Apex 26.8:1 dipole amplification of +RV faint-RVS artifacts by +241 cos(b) sin(l) km/s solar rotation
+AllSky_Ultraclean_NEG_RV450_vGC_gt_700,5954,5883,98.81,5948,99.9,1.65,5490,92.21,4.4,44.86,0.1,"Mirror Solar-Antapex 10.2:1 dipole amplification of -RV faint-RVS artifacts at l in [210, 330] deg"
+ScoutW2_SolarApex_Wedge_Ultraclean_RV450,21,20,95.24,21,100.0,3.7,18,85.71,100.0,0.0,21.0,"20/21 (95.2%) G>15, 21/21 S/N<=5.60 (med 3.70), 18/21 (85.7%) v_tan<100 km/s (min 12.2 km/s), 21/21 in l=[50,130] deg (18 POS vs 3 NEG = 6:1)"
+Live_SDSS_DR18_Spectroscopic_Audit_All_Matches,22,21,95.45,22,100.0,2.93,11,50.0,50.0,18.18,2.75,"22/22 (100.0%) refuted by clean SDSS DR18 stellar spectra (S/N=19.8-96.8, A0-M6) at 32.3-143.7 sigma (|Delta RV|=415-1,024 km/s)"
