@@ -5,6 +5,8 @@
 **Paper:** https://slopdealer.com/research/papers/as-037/
 **License:** MIT
 
+> **Correction notice (9 December 2026).** 3 objects are relabelled after a SIMBAD re-check; 1 cross-reference to earlier studies is added. See the [notice at the end of this file](#correction-notice-9-december-2026) and `tables/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Overview
 
 Open-data archive for Space Dealer Astronomy Study AS-037, presenting an archive-wide forensic audit of extreme radial velocities (`|RV| > 450 km/s`) in Gaia Data Release 4 (`gaiadr4.gaia_source`), live spectroscopic refutation using Sloan Digital Sky Survey Data Release 18 (`SDSS DR18`), and a `10,000`-draw Monte Carlo 6D kinematic, parallax zero-point resilience, and symplectic 3D Milky Way orbital back-integration audit of `47` genuine non-trap high-velocity stars (including a visually verified Gold 12 flagship portfolio).
@@ -34,3 +36,17 @@ python verify_as037.py
 ```
 
 Expected result: `16/16 PASS`.
+
+## Correction notice (9 December 2026)
+
+An error was found in the automated SIMBAD lookup used across this programme: it could miss existing identifications. Every catalogue object from this study has now been re-checked against SIMBAD within 3 arcseconds. Of the 3 objects with a specific SIMBAD type or at least five references: **3** are already known in the literature as the same kind of object and are now listed as independent recoveries, not discoveries. 1 object presented in this study was also reported in an earlier study of this programme. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `tables/prior_identifications_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | SIMBAD identifier | SIMBAD type | References | Status and note |
+| --- | --- | --- | --- | --- | --- |
+| `1555978179311251200` | Gaia DR4 1555978179311251200 | 2MASS J12554876+5050510 | chemically peculiar star | 5 | **Known Object (Independent Recovery).** Already in the literature as SIMBAD-typed hypervelocity star candidate (Gaia DR2 unbound study) (SIMBAD: 2MASS J12554876+5050510, 5 references). This row is an independent recovery, not a new discovery. |
+| `4998248468230919936` | Gaia DR4 4998248468230919936 | Gaia DR3 4998248468230919936 | high-velocity star | 2 | **Known Object (Independent Recovery).** Already in the literature as hypervelocity star candidate from Du et al. 2019 (SIMBAD: Gaia DR3 4998248468230919936, 2 references). This row is an independent recovery, not a new discovery. |
+| `6121956124983072768` | Gaia DR4 6121956124983072768 | Gaia DR3 6121956124983072768 | high-velocity star | 1 | **Known Object (Independent Recovery).** Already in the literature as high-velocity star candidate from Gaia DR2 unbound-star study (SIMBAD: Gaia DR3 6121956124983072768, 1 reference). This row is an independent recovery, not a new discovery. |
+
+Object also reported in an earlier study of this programme:
+
+- `2106311133727343872`: first reported in AS-018 (https://slopdealer.com/research/papers/as-018/).
