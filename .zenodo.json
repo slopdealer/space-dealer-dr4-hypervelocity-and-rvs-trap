@@ -1,7 +1,7 @@
 {
   "title": "Spurious Faint-Star Gaia DR4 Radial Velocities Above 450 km/s, and 47 High-Velocity Stars of Which At Most Two Stay Unbound (AS-037)",
   "upload_type": "dataset",
-  "description": "Open-data archive for Space Dealer Astronomy Study AS-037 (Slop Dealer Research Institute, Perth, WA, Australia). Presents an archive-wide forensic audit of all 388,522 Gaia DR4 stars with |RV| > 450 km/s (98.93% at G >= 15.0) and a 30,000-star all-sky ultraclean sample (22,548 nominally unbound: 98.78% G > 15.0, 99.88% RVS S/N < 6.0, 90.98% slow disk v_tan < 100 km/s), proving a 26.8:1 Solar-Apex (+RV) and 10.2:1 Solar-Antapex (-RV) false-hypervelocity dipole amplified by Galactic rotation. Cross-matching 967 faint/low-v_tan ultraclean |RV| > 450 km/s stars against live SDSS DR18 spectroscopy yields 22 clean stellar spectra (A0 to M6, S/N = 19.8-96.8), of which 22/22 (100.0%) are catastrophically refuted at 32.3-143.7 sigma combined quadrature (46.3-221.1 sigma vs Gaia quoted error; |Delta RV| = 415.4-1,024.0 km/s), anchored by DR4 1252403912234756352 (+574.2 vs -48.5 km/s) and bright G = 14.95 A0 star DR4 2506691455390209152 (88.4 sigma at S/N = 3.25). Removing the faint-RVS trap isolates 47 genuine ultraclean high-velocity stars audited with 10,000-draw Monte Carlo 6D kinematics across raw parallax, +0.030 mas shift, and Gaia DR4 tentative_parallax_bias (-0.059 mas median) plus symplectic 3D Milky Way back-integrations, anchored by a Gold 12 visually verified portfolio led by all-zero-point-immune inbound giant DR4 2106311133727343872 (641 km/s at +0.030 mas, 547 km/s at full DR4 bias, V_R = -513 km/s), bright outbound giant DR4 1555978179311251200 (G = 12.70, RVS S/N = 35.8, P_unbound = 90.8%), nearby pure-astrometry vertical disk-ejection F-stars DR4 2276849437345844864 (1.30 Myr), 396652672308926336 (3.00 Myr), and 1418512459602588416 (3.32 Myr), and Galactic-Center back-projection candidate DR4 2264380258228486784 (r_min = 0.21 kpc at RV = 0). Full paper: https://slopdealer.com/research/papers/as-037/",
+  "description": "Of 388,522 Gaia DR4 stars with radial velocities above 450 km/s, almost all are faint stars whose RVS spectra have expected signal-to-noise below 6, and all 22 with SDSS DR18 spectra disagree with Gaia by 415 to 1,024 km/s. This confirms for DR4 a known failure mode of faint Gaia velocities (Boubert et al. 2019; Katz et al. 2023); the excess toward the Solar apex follows from adding the Sun's motion to symmetric noise. After removing such stars, 47 high-velocity stars remain, but once the DR4 parallax bias is applied only one or two have a better-than-even chance of exceeding the escape speed, and the clearest case rests on a Gaia velocity below the signal-to-noise cut the study recommends. Version 1.1.0 (2026-12-09) carries the revised title and summary, a correction notice with cross-references to earlier work and a table of objects relabelled or annotated after standard checks. It supersedes version 1.0.0. Full paper: https://slopdealer.com/research/papers/as-037/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -29,5 +29,6 @@
       "relation": "isSupplementTo",
       "scheme": "url"
     }
-  ]
+  ],
+  "publication_date": "2026-12-09"
 }
