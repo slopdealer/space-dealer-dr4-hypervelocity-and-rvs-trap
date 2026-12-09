@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "The Gaia DR4 Faint-RVS Solar-Apex False-Hypervelocity Trap (22/22 SDSS DR18 Spectroscopic Refutation) and Zero-Point-Resilient Unbound Hypervelocity Stars (AS-037)"
+title: "Spurious Faint-Star Gaia DR4 Radial Velocities Above 450 km/s, and 47 High-Velocity Stars of Which At Most Two Stay Unbound (AS-037)"
 message: "If you use these Gaia DR4 RVS artifact audits, SDSS DR18 spectroscopic refutations, 6D Monte Carlo hypervelocity catalogs, or verification scripts, please cite this study."
 type: dataset
 authors:
