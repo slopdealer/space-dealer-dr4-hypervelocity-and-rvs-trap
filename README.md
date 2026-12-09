@@ -11,6 +11,8 @@
 
 > **Note (9 December 2026).** Some objects in this study have existing catalogue entries that the text does not mention. See [Further catalogue entries](#further-catalogue-entries-9-december-2026) below.
 
+> **Standard checks notice (9 December 2026).** 1 object is relabelled after standard astronomical checks; a note is added for 1 object. See the [notice in this file](#standard-checks-notice-9-december-2026) and `tables/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Overview
 
 Open-data archive for Space Dealer Astronomy Study AS-037, presenting an archive-wide forensic audit of extreme radial velocities (`|RV| > 450 km/s`) in Gaia Data Release 4 (`gaiadr4.gaia_source`), live spectroscopic refutation using Sloan Digital Sky Survey Data Release 18 (`SDSS DR18`), and a `10,000`-draw Monte Carlo 6D kinematic, parallax zero-point resilience, and symplectic 3D Milky Way orbital back-integration audit of `47` genuine non-trap high-velocity stars (including a visually verified Gold 12 flagship portfolio).
@@ -64,6 +66,15 @@ Where the text above describes one of these objects as uncatalogued, new, absent
 | Gaia DR4 source ID | Name used in this study | Existing entry | Catalogue | Listed type | Separation (arcsec) |
 |---|---|---|---|---|---|
 | `2106311133727343872` | Gaia DR4 2106311133727343872 | ASASSN-V J190315.94+445330.3 | ASAS-SN variable stars | ROT; period 1.0421 d | 0.34 |
+
+## Standard checks notice (9 December 2026)
+
+Every catalogue object of this programme has been re-examined with a set of standard astronomical checks: orbit and velocity consistency, lens geometry, contamination of the image by neighbouring sources, and comparison with catalogues published by other groups. 2 objects of this study are affected: **1** is now listed as under review because a decisive check failed; for **1** a note is added and the status is unchanged. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `tables/standard_checks_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | Note |
+| --- | --- | --- | --- |
+| `2359440838109341568` | Gaia DR4 2359440838109341568 | **Under Review (Failed Standard Check)** (was Gold Discovery) | Catalogued as GD 684 in the Giclas proper-motion lists (1972, 1980); its high-velocity reading rests on an RVS spectrum with S/N 5.33, below the S/N 6 cut. The Gaia radial velocity of -667.1 km/s is given an outlier probability of 0.76 by Gaia's classifier (above 0.5), so it should not be used as the star's velocity. |
+| `6891260874515781632` | Gaia DR4 6891260874515781632 | Unchanged: Under Review (Failed Standard Check) | Gaia epoch velocities scatter by 110 km/s against 16 km/s errors, so the combined velocity is not a systemic value; the escape test gives a 7 to 10% chance of being unbound. Gaia's epoch velocities scatter by 110.2 km/s against a mean epoch error of 15.8 km/s (more than 3 times), so the systemic velocity is unknown and a speed claim cannot rest on -136.5 km/s. |
 
 ## Acknowledgements
 
