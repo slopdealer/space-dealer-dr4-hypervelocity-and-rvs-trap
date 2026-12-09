@@ -7,6 +7,8 @@
 
 > **Correction notice (9 December 2026).** 3 objects are relabelled after a SIMBAD re-check; 1 cross-reference to earlier studies is added. See the [notice at the end of this file](#correction-notice-9-december-2026) and `tables/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
 
+> **Note (9 December 2026).** Some objects in this study have existing catalogue entries that the text does not mention. See [Further catalogue entries](#further-catalogue-entries-9-december-2026) below.
+
 ## Overview
 
 Open-data archive for Space Dealer Astronomy Study AS-037, presenting an archive-wide forensic audit of extreme radial velocities (`|RV| > 450 km/s`) in Gaia Data Release 4 (`gaiadr4.gaia_source`), live spectroscopic refutation using Sloan Digital Sky Survey Data Release 18 (`SDSS DR18`), and a `10,000`-draw Monte Carlo 6D kinematic, parallax zero-point resilience, and symplectic 3D Milky Way orbital back-integration audit of `47` genuine non-trap high-velocity stars (including a visually verified Gold 12 flagship portfolio).
@@ -50,3 +52,13 @@ An error was found in the automated SIMBAD lookup used across this programme: it
 Object also reported in an earlier study of this programme:
 
 - `2106311133727343872`: first reported in AS-018 (https://slopdealer.com/research/papers/as-018/).
+
+## Further catalogue entries (9 December 2026)
+
+The SIMBAD re-check recorded elsewhere in this file searched within 3 arcseconds of the Gaia 2016 position. That radius misses stars with large proper motions, and that re-check did not include the variable-star catalogues. A further check run on the same day found the additional entries below. The check searched SIMBAD at the year-2000 position of each star and matched positions against AAVSO VSX, the ASAS-SN variable star catalogue, the ZTF catalogue of periodic variables (Chen et al. 2020) and the Multiple Star Catalog (Tokovinin 2018).
+
+Where the text above describes one of these objects as uncatalogued, new, absent from VSX or unclassified, this table supersedes that description. The measurements reported in this study are not changed by this section.
+
+| Gaia DR4 source ID | Name used in this study | Existing entry | Catalogue | Listed type | Separation (arcsec) |
+|---|---|---|---|---|---|
+| `2106311133727343872` | Gaia DR4 2106311133727343872 | ASASSN-V J190315.94+445330.3 | ASAS-SN variable stars | ROT; period 1.0421 d | 0.34 |
