@@ -6,13 +6,13 @@
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 1854,
-      "sha256": "6681382a13a4dc591ea32ebdfe38b20edbb1d53522c5c32261f68c97f9a0c690"
+      "bytes": 1814,
+      "sha256": "06e3549eed807c0c6f7dfa2d7acb5a01a07763644c85142916837fa08bf658c4"
     },
     {
       "path": "CITATION.cff",
       "bytes": 702,
-      "sha256": "ba0361639198a978c51c22fff696808c59554ada7750138c04439d17bfcc5579"
+      "sha256": "6de12f5d6a871cc4ba395e5123f1025123751139e57afdc1a3af0eabf808e763"
     },
     {
       "path": "figures/fig1_faint_rvs_solar_apex_trap_and_sdss_proof.png",
@@ -36,8 +36,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 13431,
-      "sha256": "2197e2fd9e8c575f51d751d97b67cf2ab6bbaccf781bee44b870dac0baf608ca"
+      "bytes": 14782,
+      "sha256": "7163d2b13b3de319c5a3ffc005e056e1f27631c12df76d5b7eabac82525d1d73"
     },
     {
       "path": "tables/as037_faint_rvs_false_hvs_audit.csv",

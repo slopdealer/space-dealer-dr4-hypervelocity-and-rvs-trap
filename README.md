@@ -13,6 +13,8 @@
 
 > **Standard checks notice (9 December 2026).** 1 object is relabelled after standard astronomical checks; a note is added for 1 object. See the [notice in this file](#standard-checks-notice-9-december-2026) and `tables/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged. Archived versions before 1.1.0 predate this notice.
 
+> **Catalogue audit notice (11 December 2026).** 1 object gets a correction or a credit to earlier catalogue entries, with its status unchanged. See the [notice in this file](#catalogue-audit-notice-11-december-2026) and `tables/catalogue_audit_20261211.csv`. The archived versions before this one predate the notice.
+
 ## Overview
 
 Open-data archive for Space Dealer Astronomy Study AS-037, presenting an archive-wide forensic audit of extreme radial velocities (`|RV| > 450 km/s`) in Gaia Data Release 4 (`gaiadr4.gaia_source`), live spectroscopic refutation using Sloan Digital Sky Survey Data Release 18 (`SDSS DR18`), and a `10,000`-draw Monte Carlo 6D kinematic, parallax zero-point resilience, and symplectic 3D Milky Way orbital back-integration audit of `47` genuine non-trap high-velocity stars (including a visually verified Gold 12 flagship portfolio).
@@ -75,6 +77,16 @@ Every catalogue object of this programme has been re-examined with a set of stan
 | --- | --- | --- | --- |
 | `2359440838109341568` | Gaia DR4 2359440838109341568 | **Under Review (Failed Standard Check)** (was Gold Discovery) | Catalogued as GD 684 in the Giclas proper-motion lists (1972, 1980); its high-velocity reading rests on an RVS spectrum with S/N 5.33, below the S/N 6 cut. The Gaia radial velocity of -667.1 km/s is given an outlier probability of 0.76 by Gaia's classifier (above 0.5), so it should not be used as the star's velocity. |
 | `6891260874515781632` | Gaia DR4 6891260874515781632 | Unchanged: Under Review (Failed Standard Check) | Gaia epoch velocities scatter by 110 km/s against 16 km/s errors, so the combined velocity is not a systemic value; the escape test gives a 7 to 10% chance of being unbound. Gaia's epoch velocities scatter by 110.2 km/s against a mean epoch error of 15.8 km/s (more than 3 times), so the systemic velocity is unknown and a speed claim cannot rest on -136.5 km/s. |
+
+## Catalogue audit notice (11 December 2026)
+
+Every published object was checked again against SIMBAD, the Gaia DR3 variability, classification and orbit tables, AAVSO VSX, ASAS-SN, the ZTF and ATLAS variable catalogues, the Multiple Star Catalog, the Washington Double Star Catalog, SB9, Milliquas, the Kepler and TESS eclipsing-binary catalogues, a position sweep of recent VizieR catalogues and Zenodo. 1 object gets a correction or a credit to earlier catalogue entries, with its status unchanged.
+
+Machine-readable copy: `tables/catalogue_audit_20261211.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | What the catalogues show |
+| --- | --- | --- | --- |
+| `2620621956907109888` | Gaia DR4 2620621956907109888 | Gold Discovery | Zhang et al. (2025) list it as a hot subdwarf candidate (confidence 0.68). Its temperature of about 8,500 K and its distance of about 4 kpc fit a blue horizontal-branch star instead, so the speed stands. |
 
 ## Acknowledgements
 
