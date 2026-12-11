@@ -2,17 +2,17 @@
   "study_id": "AS-037",
   "title": "The Gaia DR4 Faint-RVS Solar-Apex False-Hypervelocity Trap (22/22 SDSS DR18 Spectroscopic Refutation) and Zero-Point-Resilient Unbound Hypervelocity Stars (AS-037)",
   "generated_utc": "2026-12-07T17:10:44Z",
-  "file_count": 12,
+  "file_count": 13,
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 1814,
-      "sha256": "06e3549eed807c0c6f7dfa2d7acb5a01a07763644c85142916837fa08bf658c4"
+      "bytes": 1764,
+      "sha256": "3c6b5253177ef5ddb5e9bf4915eda31e43faf71b1a3e5ad50444e579376bba83"
     },
     {
       "path": "CITATION.cff",
       "bytes": 702,
-      "sha256": "6de12f5d6a871cc4ba395e5123f1025123751139e57afdc1a3af0eabf808e763"
+      "sha256": "bb1f1552ac6c9aa4248d0eeaea5f6ccf6c771c15f3e471b9304b85364155c7fa"
     },
     {
       "path": "figures/fig1_faint_rvs_solar_apex_trap_and_sdss_proof.png",
@@ -63,6 +63,11 @@
       "path": "verify_as037.py",
       "bytes": 13722,
       "sha256": "f4e86e8403883d2d4d4d66eb773d4ae7ddc489d19ce576b0671647c0d004eec2"
+    },
+    {
+      "path": "tables/catalogue_audit_20261211.csv",
+      "bytes": 348,
+      "sha256": "5df5419c8bcefa60c453fdbc8f18c1b3934c699b829c221455afecc3086c32ab"
     }
   ]
 }
